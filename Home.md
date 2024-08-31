@@ -7,7 +7,15 @@
 Jellyfin-FFmpeg is a FFmpeg fork which includes improvements and additional custom code to support more transcoding use cases in [Jellyfin](https://jellyfin.org).
 
 ## Additional Features
-* Compiled with the lastest versions of FFmpeg dependency libraries
-* Debian/Ubuntu packages additionally include:
-  * `vainfo` compiled against latest `libva` version
-  * latest [Intel Media Driver](https://github.com/intel/media-driver)
+- **Enhanced HDR Support**  
+  - Improved support for Dolby Vision videos.
+  - Supports Dolby Vision remux to HLS with both fMP4 and MPEG-TS containers.
+  - Faster and higher-quality HDR to SDR tone mapping.
+
+- **Improved Hardware Acceleration Pipeline**  
+  - Faster hardware filters across all supported platforms.
+  - Enhanced support for Apple and Rockchip platforms.
+  - Extra workarounds for certain driver bugs.
+
+- **Additional Codec Support**  
+  - Includes support for extra codecs like AC-4.
