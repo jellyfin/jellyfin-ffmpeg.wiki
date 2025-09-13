@@ -20,7 +20,7 @@ Jellyfin-FFmpeg is a maintained FFmpeg fork with targeted improvements for [Jell
 - Devices sensitive to streaming edge cases (HLS, fMP4, MPEG‑TS, subtitles).
 
 ## Our Upstreaming Policy (Short)
-We upstream bug fixes when feasible, but many feature patches are intentionally maintained here due to different priorities and constraints in upstream FFmpeg. See: [Upstreaming & Rationale](https://github.com/jellyfin/jellyfin-ffmpeg/wiki/Upstreaming).
+We upstream bug fixes when feasible, but many feature patches are intentionally maintained here due to different priorities and constraints in upstream FFmpeg. See: [Upstreaming](https://github.com/jellyfin/jellyfin-ffmpeg/wiki/Upstreaming).
 
 ## When Upstream FFmpeg Is Enough
 - Simple direct play or basic software transcodes without HDR, DV, or HW accel.
