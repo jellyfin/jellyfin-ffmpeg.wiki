@@ -6,7 +6,7 @@ We regularly evaluate upstreaming changes. In practice, our approach is:
 ## Why Some Changes Stay Here
 - Different priorities: Upstream FFmpeg focuses on broad portability and a wide range of use cases. Jellyfin‑FFmpeg prioritizes practical server workflows (HDR/Dolby Vision playback, hardware acceleration pipelines, streaming reliability).
 - Long review cycles: Some feature patches—particularly hardware‑specific ones—can sit without review for months, or indefinitely.
-- Implementation trade‑offs: Certain implementation approaches (e.g., heavy SIMD use in the `tonemapx` filter) may face strong stylistic or architectural objections upstream despite clear benefits in Jellyfin use cases.
+- Implementation trade‑offs: Certain implementation approaches (e.g., heavy SIMD intrinsics use in the `tonemapx` filter) may face strong stylistic or architectural objections upstream despite clear benefits in Jellyfin use cases.
 - Legacy constraints: Upstream must keep building across very old CPUs, compilers, and OS versions. We do not carry that burden. Running a media server like Jellyfin on such old platforms that even the hardware vendor drops support is not practical.
 
 ## What We Still Upstream
