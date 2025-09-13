@@ -13,6 +13,8 @@ Jellyfin-FFmpeg is a maintained FFmpeg fork with targeted improvements for [Jell
 - Streaming and muxing fixes that reduce client playback issues (HLS/segment muxer improvements, Safari fMP4 fixes, Dolby Atmos pass‑through in mov, etc.).
 - Extra codec and filter support relevant to home media (e.g., AC‑4 decoding for ATSC 3.0; practical overlays/deinterlacing/transpose in hardware).
 
+For more info about additional features, see [Features](https://github.com/jellyfin/jellyfin-ffmpeg/wiki/Features)
+
 ## Who Benefits Most
 - Users streaming HDR and Dolby Vision libraries to mixed clients.
 - Systems relying on hardware acceleration (QSV/VAAPI/NVENC/Videotoolbox/AMF/RKMPP).
