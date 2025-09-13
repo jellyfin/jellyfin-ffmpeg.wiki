@@ -1,5 +1,3 @@
-# Upstreaming & Rationale
-
 We regularly evaluate upstreaming changes. In practice, our approach is:
 
 - Bug fixes: Upstreamed when feasible and aligned with upstream direction.
