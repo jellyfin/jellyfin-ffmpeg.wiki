@@ -12,7 +12,7 @@
 - NVIDIA, Intel (QSV/VPL), AMD, Apple Silicon Macs, and Rockchip RK3588 SBCs see the most improvements due to interop, driver workarounds, and added filters.
 
 ## Do you upstream your changes?
-- Bug fixes: yes, when feasible. Feature patches are harder to upstream due to different priorities and review bandwidth; see [Upstreaming & Rationale](./Upstreaming.md).
+- Bug fixes: yes, when feasible. Feature patches are harder to upstream due to different priorities and review bandwidth; see [Upstreaming](https://github.com/jellyfin/jellyfin-ffmpeg/wiki/Upstreaming).
 
 ## Are there downsides?
 - Update frequency: due to limited human power, we usually lag upstream FFmpeg by a few months. If you need bleeding‑edge upstream features immediately, they might not be available here yet.
