@@ -15,7 +15,7 @@ Jellyfin-FFmpeg is a maintained FFmpeg fork with targeted improvements for [Jell
 
 ## Who Benefits Most
 - Users streaming HDR and Dolby Vision libraries to mixed clients.
-- Systems relying on hardware acceleration (QSV/VAAPI/CUDA/Vulkan/Videotoolbox/AMF).
+- Systems relying on hardware acceleration (QSV/VAAPI/NVENC/Vulkan/Videotoolbox/AMF).
 - Servers on Apple Silicon, Intel iGPUs, NVIDIA GPUs, AMD GPUs, and Rockchip SoCs.
 - Devices sensitive to streaming edge cases (HLS, fMP4, MPEG‑TS, subtitles).
 
