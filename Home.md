@@ -8,7 +8,7 @@ Jellyfin-FFmpeg is a maintained FFmpeg fork with targeted improvements for [Jell
 
 ## Why Use Jellyfin-FFmpeg
 - Better Dolby Vision handling for remux and streaming (HLS fMP4 and MPEG-TS), including side-data preservation and improved RPU workflows.
-- Faster, higher-quality HDR to SDR tone mapping with multiple backends (CUDA, OpenCL, Videotoolbox/Metal, and an SIMD-optimized software filter).
+- Faster, higher-quality HDR to SDR tone mapping with multiple backends (CUDA, OpenCL, Vulkan, Videotoolbox/Metal, and an SIMD-optimized software filter).
 - Stronger hardware-acceleration pipelines across vendors (NVIDIA/Intel/AMD/Apple/Rockchip) with interop glue, bug workarounds, and performance tuning.
 - Streaming and muxing fixes that reduce client playback issues (HLS/segment muxer improvements, Safari fMP4 fixes, Dolby Atmos pass‑through in mov, etc.).
 - Extra codec and filter support relevant to home media (e.g., AC‑4 decoding for ATSC 3.0; practical overlays/deinterlacing/transpose in hardware).
