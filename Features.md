@@ -51,8 +51,8 @@ This page summarizes the key differences and additions in Jellyfin‑FFmpeg that
 - ID3v2 improvements (multiple values, embedded artwork like WebP) for better tagging.
 
 ## Subtitles & Filters
-- PGS subtitle overlay support in hardware filters (OpenCL/Vulkan), improving end‑to‑end HW pipelines.
-- YADIF/BWDIF implementations in OpenCL to keep deinterlacing in hardware paths where possible.
+- PGS subtitle overlay support in hardware filters, improving end‑to‑end HW pipelines.
+- YADIF/BWDIF implementations with GPU acceleration to keep deinterlacing in hardware paths where possible.
 - `sub2video` performance improvements and warnings noise reduction.
 
 ## Codecs & Utilities
