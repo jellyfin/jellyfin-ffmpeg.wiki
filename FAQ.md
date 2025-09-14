@@ -3,7 +3,7 @@
 - It includes targeted fixes and features (many hardware‑specific) that upstream may not prioritize or review quickly.
 
 ## Will this affect playback quality?
-- Yes, typically positively: improved tone mapping (CUDA/OpenCL/VideoToolbox/CPU), better HDR metadata handling, and fewer container/muxing edge cases help clients playback.
+- Yes, typically positively: improved tone mapping, better HDR metadata handling, and fewer container/muxing edge cases help clients playback.
 
 ## Is it faster?
 - Often. We include SIMD‑optimized software filters and tuned hardware paths (reduced copies/interop, smarter defaults) that improve throughput and latency.
