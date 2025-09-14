@@ -36,7 +36,7 @@ This page summarizes the key differences and additions in Jellyfin‑FFmpeg that
 - Vulkan pipeline stability improvements (image usage, linear formats where needed).
 
 ### Apple(VideoToolbox/Metal)
-- Videotoolbox filters for overlay, transpose/flip (CoreImage), bwdif deinterlacing.
+- Videotoolbox filters for overlay, transpose/flip, bwdif deinterlacing.
 - AV1 VT backports, 12‑bit decode where supported, and MJPEG encoder.
 - Hardware tonemap with Videotoolbox and format controls in `vt_scale` and a Metal based tonemap filter `tonemap_videotoolbox`.
 
